@@ -28,6 +28,7 @@ A szimulációs lépés során vizsgáljuk egy véletlen pozíció, és szomszé
 1. ...
 
 ## Alap kód
+`roka.js`:
 ```js
 // Globális változó a canvas context tárolásához
 var k;
@@ -68,4 +69,30 @@ function negyzet(x, y, meret, szin) {
 // Ezek lefutnak betöltéskor:
 vaszontKeszit(300, 300);
 negyzet(20, 40, 10, "green");
+```
+`index.html`:
+```html
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <title>Rókák</title>
+        <link link rel="stylesheet" type="text/css" href="index.css">
+    </head>
+    <body>
+        <script src="rokak.js"></script>
+    </body>
+</html>
+```
+
+`index.css` (opcionális):
+```css
+body {
+    display: flex;
+    height: 95vh;
+    width: 95vw;
+    -webkit-justify-content: center;
+    -webkit-align-content: center;
+    -webkit-align-items: center;
+}
 ```
