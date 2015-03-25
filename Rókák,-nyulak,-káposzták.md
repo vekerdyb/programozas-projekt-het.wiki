@@ -16,7 +16,7 @@ A szimulációs lépés során vizsgáljuk egy véletlen pozíció, és szomszé
 
 ## Feladat
 
-1. A töltsd le HTML [link] és JavaScript [link] kódot. A kódot olvasd át, értsd meg mi mit csinál!
+1. Használd HTML és JavaScript kódot az oldal végéről. A kódot olvasd át, értsd meg mi mit csinál! Kérdezz!
 1. Tervezd meg, hogy hogyan fogod felépíteni a megoldásodat, bontsd elemekre!
 
 ## Egy lehetséges felépítés kezdete (de kitalálhatod a sajátodat is!)
