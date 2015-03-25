@@ -20,9 +20,9 @@ A szimulációs lépés során vizsgáljuk egy véletlen pozíció, és szomszé
 1. Tervezd meg, hogy hogyan fogod felépíteni a megoldásodat, bontsd elemekre!
 
 ## Egy lehetséges felépítés kezdete (de kitalálhatod a sajátodat is!)
-1. Találd ki, hogy hogyan fogod tárolni a életteret!
-1. Írj függvényt, ami a az életteret ábrázoló "vászon" (canvas) `x`, `y` coordinátájára `szin` színű, 10x10 pixel nagyságú négyzetet rajzol!
+1. Találd ki, hogy hogyan fogod tárolni a életteret! (egy változóban, függetlenül a megjelenítéstől)
 1. Írj függvényt az élettér (x,y) koordinátáján található mező értékének beállítására
 1. Írj függvényt az élettér (x,y) koordinátáján található mező értékének kiolvasására
-1. Írj függvényt, ami elhelyez R rókát, N nyulat és K káposztát véletlenszerűen az élettéren
+1. Írj függvényt, ami elhelyez R rókát, N nyulat és K káposztát véletlenszerűen az élettérben 
+1. Írj függvényt, ami kirajzolja az aktuális életteret a képernyőre!
 1. ...
