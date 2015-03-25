@@ -25,5 +25,4 @@ A szimulációs lépés során vizsgáljuk egy véletlen pozíció, és szomszé
 1. Írj függvényt az élettér (x,y) koordinátáján található mező értékének beállítására
 1. Írj függvényt az élettér (x,y) koordinátáján található mező értékének kiolvasására
 1. Írj függvényt, ami elhelyez R rókát, N nyulat és K káposztát véletlenszerűen az élettéren
-
-...
+1. ...
