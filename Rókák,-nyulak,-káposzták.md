@@ -33,6 +33,7 @@ A szimulációs lépés során vizsgáljuk egy véletlen pozíció, és szomszé
 JS Fiddle: http://jsfiddle.net/kayk6wzc/
 
 Vagy offline munkához mentsd ezeket egy mappába:
+
 `roka.js`:
 ```js
 // Globális változó a canvas context tárolásához
