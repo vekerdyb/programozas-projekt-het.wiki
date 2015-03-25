@@ -1,4 +1,4 @@
-#Róka-nyúl-káposzta:
+#Rókák, nyulak, káposzták
 
 ##Szabályok: 
 Jelölje egy 50-szer 50-es táblázat az életteret, ahol egy táplálékláncot alkotó 3 faj (Róka, Nyúl, Káposzta) egyedei élnek. A táblázat elemeinek tartalma 4 különböző állapotot vehet föl. (R (róka), N (nyúl), K (káposzta) és 0 (üres).) 
