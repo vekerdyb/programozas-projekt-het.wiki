@@ -21,6 +21,10 @@ A szimulációs lépés során vizsgáljuk egy véletlen pozíció, és szomszé
 1. Használd HTML és JavaScript kódot az oldal végéről. A kódot olvasd át, értsd meg mi mit csinál! Kérdezz!
 1. Tervezd meg, hogy hogyan fogod felépíteni a megoldásodat, bontsd elemekre!
 
+A szimuláció futtatásához, ha mondjuk a szimuláció egy lépése egy `lepes` nevű függvényben van, akkor a következő kódot tudod használni:
+
+`setInterval(lepes, 1000)` Ahol az első paraméter a futtatandó függvény (ne hívd meg!), a második pedig hogy hány ezredmásodpercenként fusson.
+
 ## Egy lehetséges felépítés kezdete (de kitalálhatod a sajátodat is!)
 1. Találd ki, hogy hogyan fogod tárolni a életteret! (egy változóban, függetlenül a megjelenítéstől)
 1. Írj függvényt az élettér (x,y) koordinátáján található mező értékének beállítására
