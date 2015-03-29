@@ -56,5 +56,42 @@ Játssz! Nézd meg mi történik, ahogy változtatod az együtthatókat és a sz
 
 A trigonometrikus függvényekben (vagy szögfüggvényekben) y értéke egy szögfüggvénytől (sin, cos, tan) függ, amiben x a változó. Például: y = sin(x). Vagy: y = 5 * cos(2x) + 5.
 
-Megjegyzések: 
-1. JavaScriptben a Math _könyvtár_at használva
+JavaScriptben a Math _könyvtárat_ használva tudunk sin-t, cos-t, tan-t számolni: `Math.sin()`, stb.
+
+**Feladat**: a meglévő kódot használva, azt kiegészítve:
+* rajzold ki az y = sin(x) függvényt.
+* rajzold ki az y = sin(2x) + 10 függvényt.
+* írj JavaScript függvényt, ami tetszőleges trigonometriai függvényt rajzol ki
+
+Megjegyzés: JavaScriptben nem csak értékeket és változókat, hanem függvényeket is lehet paraméterben átadni. Egy különleges függvénnyel, a `.apply()`-lal pedig ezeket meg lehet hívni.
+
+Példa:
+```js
+function osszead(a, b) {
+  return a + b;
+}
+
+function kivon(a, b) {
+  return a - b;
+}
+
+function osszeadVagyKivon(fuggveny, a, b) {
+  // a this a belső működéshez kell, részleteire itt most nem térünk ki, de fontos, hogy ott legyen, anélkül nem fog működni!
+  // Figyelj arra, hogy a második paraméter egy tömb, ami meghívott függvény paramétereit tartalmazza sorban.
+  return fuggveny.apply(this, [a, b]);
+}
+
+console.log(osszeadVagyKivon(osszead, 1, 2));
+console.log(osszeadVagyKivon(kivon, 1, 2));
+```
+
+Erre ebben a feladatban nem biztos hogy szükséged lesz, de ha ennek a segítségével oldod meg, akkor egy sokkal általánosabb, több esetben is felhasználható megoldásod lesz.
+
+# Gondolkodni való
+Tudnál írni egy tetszőleges függvény kirajzolót?
+
+Ami például kirajzolná az y = 2x² + cos(x) - x + 12 függvényt?
+
+Vagy az y = x² + 3x² + 52x - 15 + 3x - 12x² függvényt?
+
+Hogyan? Milyen megkötéseket tennél?
