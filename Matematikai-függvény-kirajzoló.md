@@ -25,7 +25,36 @@ A legegyszerűbb ilyen szabály, hogy y értéke (x-től függetlenül) egy szá
 Ezt ábrázolni úgy tudjuk, hogy minden adott x értékhez (pl a [-20, 20] as tartományon: -20, -19, ... -1, 0, 1 ... 20) y = 2-nél teszünk egy pontot. Így végül egy egyenest fogunk kapni, ami párhuzamos az x tengellyel, és 2 távolságra van attól.
 
 **Feladat**: a meglévő kódot használva, azt kiegészítve:
-* Rajzold ki (neked tetsző, de nem fekete vagy fehér színnel) az y = 21 konstans függvényt.
-* Írj JavaScript függvényt, ami tetszőleges értékű konstans függvényt rajzol ki
+* rajzold ki (neked tetsző, de nem fekete vagy fehér színnel) az y = 21 konstans függvényt.
+* írj JavaScript függvényt, ami tetszőleges értékű konstans függvényt rajzol ki
 
 Figyelj oda arra, hogy mi azt akarjuk, hogy a (0, 0) pont a vászon közepén legyen, de a valódi (0, 0) pont a vászon bal felső sarkában van.
+
+## 3. Lineáris függvények
+
+Eggyel bonyolultabb függvények, ahol y már függ x értékétől, például: y = 2x (ez milyen alakot fog kirajzolni szerinted?), vagy y = 2x + 5 (és ez?).
+
+**Feladat**: a meglévő kódot használva, azt kiegészítve:
+* rajzold ki (egy újabb színnel) az y = 2x + 3 lineáris függvényt.
+* írj JavaScript függvényt, ami tetszőleges lineáris függvényt rajzol ki
+
+Játssz a vadonatúj függvény ábrázolóddal, nézd meg mi történik, ahogy változtatod x együtthatóját (azt a számot amivel x meg van szorozva a szabályban, a feladatban a 2), vagy a szabad tagot (a másik szám, ami szabadon álldogál, a feladatban a 3), mi lesz ha valamelyiket (vagy mindkettőt) negatívvá teszed, stb.
+
+## 4. Másodfokú függvények
+
+Olyan függvények, aminek a szabályában az x magával is meg lehet szorozva, például: y = x² + 3x + 1.
+
+**Feladat**: a meglévő kódot használva, azt kiegészítve:
+* rajzold ki (egy újabb színnel) az y = x² függvényt.
+* rajzold ki (egy újabb színnel) az y = x² + 1 függvényt.
+* rajzold ki (egy újabb színnel) az y = x² + 2x + 1 függvényt.
+* írj JavaScript függvényt, ami tetszőleges másodfokú függvényt rajzol ki
+
+Játssz! Nézd meg mi történik, ahogy változtatod az együtthatókat és a szabad tagot!
+
+## 5. Trigonometrikus függvények
+
+A trigonometrikus függvényekben (vagy szögfüggvényekben) y értéke egy szögfüggvénytől (sin, cos, tan) függ, amiben x a változó. Például: y = sin(x). Vagy: y = 5 * cos(2x) + 5.
+
+Megjegyzések: 
+1. JavaScriptben a Math _könyvtár_at használva
