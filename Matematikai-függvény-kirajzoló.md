@@ -6,7 +6,7 @@ Ebben az összetett feladatban egy matematikai függvény kirajzolót fogunk elk
 
 ## Előkészületek
 
-Ha JsFiddleben dolgozol, kattints ide: http://jsfiddle.net/tstkktcc/
+Ha JsFiddleben dolgozol, kattints ide: http://jsfiddle.net/tstkktcc/1/
 
 Ha offline szeretnél dolgzni, itt eléred a három fájlt, amire szükséged lesz, ezeket mentsd el egy tetszőleges mappába. https://github.com/vekerdyb/programozas-projekt-het/tree/master/fuggvenyek
 
